@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "ConsoleA.9220cf00\\x64\\Debug\\TaskManager.obj",
+            "outputs": [
+                "ConsoleA.9220cf00\\x64\\Debug\\TaskManager.cpp.obj.dt.module.json",
+                "ConsoleA.9220cf00\\x64\\Debug\\TaskManager.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

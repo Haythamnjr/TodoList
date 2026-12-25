@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "ConsoleA.9220cf00\\x64\\Release\\Task.obj",
+            "outputs": [
+                "ConsoleA.9220cf00\\x64\\Release\\Task.h.obj.dt.module.json",
+                "ConsoleA.9220cf00\\x64\\Release\\Task.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

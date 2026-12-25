@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "ConsoleA.9220cf00\\x64\\Release\\xutility.obj",
+            "outputs": [
+                "ConsoleA.9220cf00\\x64\\Release\\xutility.obj.dt.module.json",
+                "ConsoleA.9220cf00\\x64\\Release\\xutility.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
